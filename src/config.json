@@ -3,7 +3,7 @@
   "MACROS": {
     "puf_macro": {
       "instances": {
-        "u_puf": {
+        "u_puf_macro": {
           "location": [20, 20],
           "orientation": "N"
         }
