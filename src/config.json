@@ -12,8 +12,10 @@
       "lef": ["dir::../macros/puf_macro.lef"]
     }
   },
-  "PDN_MACRO_CONNECTIONS": "u_puf_macro vccd1 vssd1 VPWR VGND",
-  "VERILOG_POWER_DEFINE": "USE_POWER_PINS",
+  "PDN_MACRO_CONNECTIONS": [
+    "u_puf_macro vccd1 vssd1 VPWR VGND"
+  ],
+
   "ERROR_ON_PDN_VIOLATIONS": false,
 
   
