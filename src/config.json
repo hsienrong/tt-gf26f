@@ -12,9 +12,9 @@
       "lef": ["dir::../macros/puf_macro.lef"]
     }
   },
-  "IGNORE_DISCONNECTED_MODULES": [
-    "my_logo", "logo"
-  ],
+  "PDN_MACRO_CONNECTIONS": "u_puf_macro vccd1 vssd1 VPWR VGND",
+  "VERILOG_POWER_DEFINE": "USE_POWER_PINS",
+  "ERROR_ON_PDN_VIOLATIONS": false,
 
   
     
