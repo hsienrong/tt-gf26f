@@ -7,10 +7,10 @@
 
 (* blackbox *) (* keep *)
 module puf_macro (
-    `ifdef USE_POWER_PINS
-      inout vccd1,
-      inout vssd1,
-    `endif
+  `ifdef USE_POWER_PINS
+      inout VPWR,
+      inout VGND,
+  `endif
     // Challenge inputs
     input wire C_0,
     input wire C_1,
@@ -210,8 +210,8 @@ module tt_um_puf_macro (
     (* keep *)
     puf_macro u_puf_macro (
         `ifdef USE_POWER_PINS
-            .VPWR(vccd1),
-            .VGND(vssd1),
+          .VPWR(vccd1),
+          .VGND(vssd1),
         `endif
 
         .C_0  (challenge[0]),
