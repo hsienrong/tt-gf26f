@@ -4,7 +4,7 @@
     "mux2_xbar_dual": {
       "instances": {
         "u_mux2_xbar_dual": {
-          "location": [30, 30],
+          "location": [20, 20],
           "orientation": "N"
         }
       },

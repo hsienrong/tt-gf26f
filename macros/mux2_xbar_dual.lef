@@ -5,14 +5,14 @@ VERSION 5.7 ;
 MACRO mux2_xbar_dual
   CLASS BLOCK ;
   FOREIGN mux2_xbar_dual ;
-  ORIGIN 1.840 1.020 ;
-  SIZE 10.580 BY 9.860 ;
+  ORIGIN 0.460 2.720 ;
+  SIZE 9.200 BY 11.560 ;
   PIN VDD
     DIRECTION INOUT ;
     USE POWER ;
     PORT
       LAYER met3 ;
-        RECT 0.000 5.440 0.920 6.460 ;
+        RECT 0.000 -2.720 0.920 -1.360 ;
     END
   END VDD
   PIN VSS
@@ -20,7 +20,7 @@ MACRO mux2_xbar_dual
     USE GROUND ;
     PORT
       LAYER met3 ;
-        RECT 2.760 5.440 3.680 6.460 ;
+        RECT 2.760 -2.720 3.680 -1.360 ;
     END
   END VSS
   PIN in_1
@@ -211,11 +211,11 @@ MACRO mux2_xbar_dual
         RECT 6.210 0.195 6.690 0.340 ;
         RECT 0.085 -0.760 6.775 -0.130 ;
       LAYER met3 ;
+        RECT 0.000 -1.360 0.920 6.460 ;
         RECT 1.380 5.440 1.840 7.140 ;
-        RECT 4.140 5.440 4.600 7.140 ;
-        RECT 0.000 -1.020 0.920 5.440 ;
         RECT 1.380 -1.020 2.300 5.440 ;
-        RECT 2.760 -1.020 3.680 5.440 ;
+        RECT 2.760 -1.360 3.680 6.460 ;
+        RECT 4.140 5.440 4.600 7.140 ;
         RECT 4.140 -1.020 5.060 5.440 ;
         RECT 5.980 -1.020 6.900 6.460 ;
   END
