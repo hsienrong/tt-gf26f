@@ -7,6 +7,22 @@ MACRO mux2_xbar_dual
   FOREIGN mux2_xbar_dual ;
   ORIGIN 1.840 1.020 ;
   SIZE 10.580 BY 9.860 ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 5.440 0.920 6.460 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER met3 ;
+        RECT 2.760 5.440 3.680 6.460 ;
+    END
+  END VSS
   PIN in_1
     DIRECTION INPUT ;
     USE SIGNAL ;
@@ -16,15 +32,15 @@ MACRO mux2_xbar_dual
         RECT -1.840 4.080 -0.460 4.420 ;
     END
   END in_1
-  PIN in_2
-    DIRECTION INPUT ;
+  PIN out_1
+    DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.591600 ;
+    ANTENNADIFFAREA 0.295800 ;
     PORT
       LAYER met2 ;
-        RECT -1.840 0.340 -0.460 0.680 ;
+        RECT 7.360 3.740 8.740 4.080 ;
     END
-  END in_2
+  END out_1
   PIN C_1
     DIRECTION INPUT ;
     USE SIGNAL ;
@@ -43,15 +59,6 @@ MACRO mux2_xbar_dual
         RECT 4.140 7.140 4.600 8.840 ;
     END
   END C_2
-  PIN out_1
-    DIRECTION OUTPUT ;
-    USE SIGNAL ;
-    ANTENNADIFFAREA 0.295800 ;
-    PORT
-      LAYER met2 ;
-        RECT 7.360 3.740 8.740 4.080 ;
-    END
-  END out_1
   PIN out_2
     DIRECTION OUTPUT ;
     USE SIGNAL ;
@@ -61,22 +68,15 @@ MACRO mux2_xbar_dual
         RECT 7.360 0.340 8.740 0.680 ;
     END
   END out_2
-  PIN VPWR
-    DIRECTION INOUT ;
-    USE POWER ;
+  PIN in_2
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.591600 ;
     PORT
-      LAYER met3 ;
-        RECT 0.000 5.440 0.920 6.460 ;
+      LAYER met2 ;
+        RECT -1.840 0.340 -0.460 0.680 ;
     END
-  END VPWR
-  PIN VGND
-    DIRECTION INOUT ;
-    USE GROUND ;
-    PORT
-      LAYER met3 ;
-        RECT 2.760 5.440 3.680 6.460 ;
-    END
-  END VGND
+  END in_2
   OBS
       LAYER nwell ;
         RECT 0.020 -0.865 1.820 5.415 ;
