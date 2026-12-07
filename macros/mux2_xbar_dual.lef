@@ -2,25 +2,25 @@ VERSION 5.7 ;
   NOWIREEXTENSIONATPIN ON ;
   DIVIDERCHAR "/" ;
   BUSBITCHARS "[]" ;
-MACRO mux2_xbar_dual
+MACRO macro
   CLASS BLOCK ;
-  FOREIGN mux2_xbar_dual ;
-  ORIGIN 0.000 0.005 ;
-  SIZE 10.580 BY 11.565 ;
+  FOREIGN macro ;
+  ORIGIN 0.000 0.425 ;
+  SIZE 10.580 BY 11.985 ;
   PIN VPWR
     DIRECTION INOUT ;
     USE POWER ;
     PORT
-      LAYER met3 ;
-        RECT 1.890 0.030 2.680 1.270 ;
+      LAYER met4 ;
+        RECT 1.840 -0.425 2.765 1.360 ;
     END
   END VPWR
   PIN VGND
     DIRECTION INOUT ;
-    USE POWER ;
+    USE GROUND ;
     PORT
-      LAYER met3 ;
-        RECT 4.690 0.070 5.480 1.310 ;
+      LAYER met4 ;
+        RECT 4.595 -0.425 5.520 1.360 ;
     END
   END VGND
   PIN in_1
@@ -218,18 +218,14 @@ MACRO mux2_xbar_dual
         RECT 5.980 8.160 6.440 9.860 ;
         RECT 5.980 1.700 6.900 8.160 ;
         RECT 7.820 1.700 8.740 9.180 ;
-        RECT 1.790 1.270 2.810 1.360 ;
-        RECT 1.790 0.030 1.890 1.270 ;
-        RECT 2.680 0.030 2.810 1.270 ;
-        RECT 1.790 0.000 2.810 0.030 ;
-        RECT 4.550 1.310 5.570 1.360 ;
-        RECT 4.550 0.070 4.690 1.310 ;
-        RECT 5.480 0.070 5.570 1.310 ;
-        RECT 4.550 0.000 5.570 0.070 ;
+        RECT 1.790 0.000 2.810 1.360 ;
+        RECT 4.550 0.000 5.570 1.360 ;
       LAYER met4 ;
-        RECT 1.835 -0.005 2.765 1.365 ;
-        RECT 4.595 -0.005 5.525 1.365 ;
+        RECT 1.835 1.360 2.765 1.365 ;
+        RECT 4.595 1.360 5.525 1.365 ;
+        RECT 1.835 -0.005 1.840 1.360 ;
+        RECT 5.520 -0.005 5.525 1.360 ;
   END
-END mux2_xbar_dual
+END macro
 END LIBRARY
 
