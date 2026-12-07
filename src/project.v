@@ -7,9 +7,11 @@
 
 (* blackbox *) (* keep *)
 module mux2_xbar_dual (
+  `ifdef GL_TEST
   `ifdef USE_POWER_PINS
     inout VDD,
     inout VSS,
+  `endif
   `endif
     // Challenge inputs
     input wire C_1,
@@ -35,10 +37,13 @@ module tt_um_puf_macro (
   // Hotwire
   (* keep *)
   mux2_xbar_dual u_mux2_xbar_dual (
+    `ifdef GL_TEST
     `ifdef USE_POWER_PINS
-        .VDD(vccd1),
-        .VSS(vssd1),
+        .VDD(VPWR),
+        .VSS(VGND),
     `endif
+    `endif
+
     .C_1(ui_in[0]),
     .C_2(ui_in[1]),
     .in_1(ui_in[2]),
