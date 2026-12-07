@@ -37,7 +37,7 @@ module tt_um_puf_macro (
     .in_2(ui_in[3]),
     .out_1(uo_out[0]),
     .out_2(uo_out[1])
-  )
+  );
 
 
   // All output pins must be assigned. If not used, assign to 0.
