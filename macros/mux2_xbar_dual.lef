@@ -2,9 +2,9 @@ VERSION 5.7 ;
   NOWIREEXTENSIONATPIN ON ;
   DIVIDERCHAR "/" ;
   BUSBITCHARS "[]" ;
-MACRO macro
+MACRO mux2_xbar_dual
   CLASS BLOCK ;
-  FOREIGN macro ;
+  FOREIGN mux2_xbar_dual ;
   ORIGIN 0.000 0.425 ;
   SIZE 10.580 BY 11.985 ;
   PIN VPWR
@@ -226,6 +226,6 @@ MACRO macro
         RECT 1.835 -0.005 1.840 1.360 ;
         RECT 5.520 -0.005 5.525 1.360 ;
   END
-END macro
+END mux2_xbar_dual
 END LIBRARY
 
