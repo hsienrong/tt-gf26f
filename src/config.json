@@ -12,10 +12,10 @@
       "lef": ["dir::../macros/mux2_xbar_dual.lef"]
     }
   },
-  "PDN_MACRO_CONNECTIONS": [
-    "u_mux2_xbar_dual vccd1 vssd1 VPWR VGND"
-  ],
-
+  "FP_MACRO_HORIZONTAL_HALO": 2.0,
+  "FP_MACRO_VERTICAL_HALO": 2.0,
+  "VERILOG_POWER_DEFINE": "USE_POWER_PINS",
+  "PDN_MACRO_CONNECTIONS": "u_mux2_xbar_dual VPWR VGND VPWR VGND",
   "ERROR_ON_PDN_VIOLATIONS": false,
 
   
