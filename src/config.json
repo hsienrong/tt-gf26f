@@ -1,19 +1,19 @@
 {
 
   "MACROS": {
-    "puf_macro": {
+    "mux2_xbar_dual": {
       "instances": {
-        "u_puf_macro": {
+        "u_mux2_xbar_dual": {
           "location": [20, 20],
           "orientation": "N"
         }
       },
-      "gds": ["dir::../macros/puf_macro.gds"],
-      "lef": ["dir::../macros/puf_macro.lef"]
+      "gds": ["dir::../macros/mux2_xbar_dual.gds"],
+      "lef": ["dir::../macros/mux2_xbar_dual.lef"]
     }
   },
   "PDN_MACRO_CONNECTIONS": [
-    "u_puf_macro vccd1 vssd1 VPWR VGND"
+    "u_mux2_xbar_dual vccd1 vssd1 VPWR VGND"
   ],
 
   "ERROR_ON_PDN_VIOLATIONS": false,
