@@ -4,7 +4,7 @@
     "mux2_xbar_dual": {
       "instances": {
         "u_mux2_xbar_dual": {
-          "location": [20, 20],
+          "location": [30, 30],
           "orientation": "N"
         }
       },
@@ -15,7 +15,6 @@
   "FP_MACRO_HORIZONTAL_HALO": 2.0,
   "FP_MACRO_VERTICAL_HALO": 2.0,
   "PDN_MACRO_CONNECTIONS":["u_mux2_xbar_dual VPWR VGND VDD VSS"],
-  "PDN_CONNECT_MACROS_TO_GRID": true,
   "ERROR_ON_PDN_VIOLATIONS": false,
 
   
