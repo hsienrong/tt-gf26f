@@ -36,8 +36,8 @@ module tt_um_puf_macro (
   (* keep *)
   mux2_xbar_dual u_mux2_xbar_dual (
     `ifdef USE_POWER_PINS
-        .VDD(VPWR),
-        .VSS(VGND),
+        .VDD(vccd1),
+        .VSS(vssd1),
     `endif
     .C_1(ui_in[0]),
     .C_2(ui_in[1]),
